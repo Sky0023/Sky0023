@@ -2,7 +2,7 @@
 <h1 align="center">Hi there, I'm Shivani Kashyap 👋</h1>
 
 <h3 align="center">
-Software Engineer | Applied AI | Cloud Infrastructure | AI Safety
+Software Engineer | Applied AI | Prompt Engineering | Cloud Infrastructure | AI Safety
 </h3>
 
 <p align="center">
@@ -32,7 +32,19 @@ from unsafe autonomous AI behaviour.
 - 💼 Software Developer II at Deutsche Bank
 - ☁️ Experienced in Google Cloud and Kubernetes
 - 🤖 Working with production LLM applications
+- 🧠 Working with prompt optimization, model evaluation and response validation
 - 🔐 Exploring AI agent security and trustworthy AI
+
+> [!NOTE]
+> Most of my professional engineering contributions,
+> including code commits, pull requests and code reviews,
+> are made through a separate corporate GitHub account
+> within a private enterprise environment.
+>
+> Due to organisational confidentiality requirements,
+> these contributions are not publicly accessible.
+> This personal profile showcases my independent projects,
+> technical explorations and open-source initiatives.
 
 ---
 
@@ -61,15 +73,27 @@ from unsafe autonomous AI behaviour.
 ![Istio](https://img.shields.io/badge/Istio-466BB0?style=flat-square&logo=istio&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-### Applied AI & Reliability
+### Applied AI, Prompt Engineering & Reliability
 
+
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-7C3AED?style=flat-square)
+![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
+![LLM Evaluation](https://img.shields.io/badge/LLM_Evaluation-059669?style=flat-square)
+![AI Safety](https://img.shields.io/badge/AI_Safety-DC2626?style=flat-square)
+![Vertex AI](https://img.shields.io/badge/Vertex_AI-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+
+- Prompt Engineering & Prompt Optimization
 - Google Vertex AI and Gemini
 - Google Document AI
-- LLM evaluation and accuracy validation
-- Confidence scoring and model governance
-- Model migration risk assessment
-- Cloud monitoring and root cause analysis
-- Performance testing and production reliability
+- LLM Evaluation and Accuracy Validation
+- Confidence Scoring and Log Probability Analysis
+- Structured Output Validation
+- Model Comparison and Migration Risk Assessment
+- AI Model Governance
+- Batch and Asynchronous AI Processing
+- AI Safety and Agent Security
+- Cloud Monitoring and Root Cause Analysis
+- Performance Testing and Production Reliability
 
 ---
 
