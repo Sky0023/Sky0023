@@ -33,7 +33,6 @@ from unsafe autonomous AI behaviour.
 - ☁️ Experienced in Google Cloud and Kubernetes
 - 🤖 Working with production LLM applications
 - 🔐 Exploring AI agent security and trustworthy AI
-- 🌍 Open to international engineering opportunities
 
 ---
 
